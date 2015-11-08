@@ -1,4 +1,4 @@
-Welcome to the coe wiki!
+Welcome to the dojo wiki!
 
 - [[Assumptions]]
 - [[Decisions]]
