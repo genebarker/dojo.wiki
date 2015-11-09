@@ -6,6 +6,3 @@ For the pilot, we will have (2) classes each Saturday:
 - Digicel will fill (6) seats
 - Eugene of SIFA will fill (6) seats
 - Students may bounce between classes depending on need
-
-References:
-- [[Schedule]]
