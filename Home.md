@@ -7,6 +7,7 @@ Welcome to the dojo wiki!
 ### Class
 - [[Schedule]]
 - [[Students]]
+- [[Teachers]]
 
 ### About us
 - [[Assumptions]]
