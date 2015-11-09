@@ -4,5 +4,5 @@ For the pilot, we will have (2) classes each Saturday:
 2. (6) Hackers: 8-12 year old kids that can read and do math at their current year level.
 
 - Digicel will fill (6) seats
-- Eugene of SIFA will fill (6) seats
+- Eugene will fill (6) seats
 - Students may bounce between classes depending on need
