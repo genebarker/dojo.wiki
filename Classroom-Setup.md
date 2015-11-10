@@ -1,4 +1,4 @@
-- (1) White board with pens and eraser
+- (1) Large white board with pens and eraser
 - (1) Projector connected to a workstation
 - (4) Workstations
   - Windows 7 PC or laptop
