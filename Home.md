@@ -9,6 +9,7 @@ Welcome to the dojo wiki!
 - [[Location]]
 - [[Students]]
 - [[Teachers]]
+- [[Classroom Setup]]
 
 ### About us
 - [[Assumptions]]
