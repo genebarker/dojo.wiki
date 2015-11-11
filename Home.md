@@ -6,6 +6,7 @@ Welcome to the dojo wiki!
 
 ### Class
 - [[Schedule]]
+- [[Syllabus]]
 - [[Location]]
 - [[Students]]
 - [[Teachers]]
