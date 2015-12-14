@@ -9,7 +9,7 @@ Welcome to the dojo wiki!
 - [[Syllabus]]
 - [[Location]]
 - [[Students]]
-- [[Teachers]]
+- [[Mentors]]
 - [[Classroom Setup]]
 
 ### About us
