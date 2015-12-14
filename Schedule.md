@@ -10,6 +10,8 @@ Time | Activity
 
 - 21 Nov 2015 **DONE**
 - 28 Nov 2015 **CANCELLED due to cyclone warning**
-- 05 Dec 2015
-- 12 Dec 2015
+- 05 Dec 2015 **DONE**
+- 12 Dec 2015 **DONE**
+
+**TRIAL COMPLETE**
 
