@@ -11,5 +11,6 @@ For the new CoderDojo year, we will look into the following:
 
 - Adding Ninjas class for advanced / older kids
 - Getting another mentor to backup ours
+- Expanding class size to (8) seats
 - Developing a simple 'cookie-cutter' model to launch more CoderDojos
 - Have our mentors attend, observe, and learn from other CoderDojos
