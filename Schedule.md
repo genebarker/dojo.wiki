@@ -2,9 +2,8 @@
 
 Time | Activity
 --- | ---
-09.45 - 10.00 | Setup room and equipment
-10.00 - 11.00 | Newbies session
-11.00 - 12.00 | Hackers session **NEW TIME!**
+10.00 - 11.00 | Newbies
+11.00 - 12.00 | Hackers
 
 ### Dates ###
 
