@@ -10,7 +10,7 @@ Time | Activity
 - 21 Nov 2015 **DONE**
 - 28 Nov 2015 **CANCELLED due to cyclone warning**
 - 05 Dec 2015 **DONE**
-- 12 Dec 2015 **DONE** trial is complete
+- 12 Dec 2015 **DONE** pilot completed
 - 06 Feb 2016
 
 
