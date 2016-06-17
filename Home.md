@@ -5,7 +5,7 @@ Welcome to the dojo wiki!
 # Newbies
 
 - Code.org, [Course 2](https://studio.code.org/s/course2), Stage 4
-- Fun learning [[Games]]
+- Fun learning game [Fantastic Contrpation](http://fantasticcontraption.com/original/)
 
 ## OLD STUFF
 
