@@ -1,0 +1,3 @@
+- Students will miss dojos from time to time, some more than others
+- We want to maximize number of students with hands-on PC time
+- We will pair students on PC's, each student will do step of lesson while other looks on, then swap seats
