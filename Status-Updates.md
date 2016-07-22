@@ -1,0 +1,3 @@
+- Twitter feed -- primary (parent's responsibility to check)
+- Cell phone text -- notify of emergency schedule changes
+- Email -- memo's
